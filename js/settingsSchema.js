@@ -125,9 +125,11 @@
     field("BaseCampMaxNumInGuild", "buildingBase", "number", "4", "每個公會據點數量上限", { step: "1", min: "0" }),
     field("bBuildAreaLimit", "buildingBase", "boolean", "False", "啟用建築區域限制"),
     field("MaxBuildingLimitNum", "buildingBase", "number", "0", "最大建築數量限制", { step: "1", min: "0" }),
+    field("MaxBuildingLimitNumPerPlayer", "buildingBase", "number", "0", "每位玩家最大建築數量限制", { step: "1", min: "0" }),
     field("bInvisibleOtherGuildBaseCampAreaFX", "buildingBase", "boolean", "False", "隱藏其他公會據點區域特效"),
     field("bEnableBuildingPlayerUIdDisplay", "buildingBase", "boolean", "False", "顯示建築玩家 UID"),
     field("BuildingNameDisplayCacheTTLSeconds", "buildingBase", "number", "60", "建築名稱顯示快取秒數", { step: "1", min: "0" }),
+    field("bAllowEnemyCampSpawnNearBaseCamp", "buildingBase", "boolean", "False", "允許敵人據點在據點附近生成"),
 
     field("bAutoResetGuildNoOnlinePlayers", "guild", "boolean", "False", "沒上線玩家自動退出公會"),
     field("AutoResetGuildTimeNoOnlinePlayers", "guild", "number", "72.000000", "沒上線玩家公會自動退出時間", { step: "1", min: "0" }),
@@ -203,6 +205,7 @@
     field("bAllowGlobalPalboxImport", "advancedSystem", "boolean", "False", "允許 Global Palbox 匯入"),
     field("PlayerDataPalStorageUpdateCheckTickInterval", "advancedSystem", "number", "1.000000", "玩家 Pal 儲存更新檢查 Tick 間隔", { step: "0.1", min: "0" }),
     field("MonsterFarmActionSpeedRate", "advancedSystem", "number", "1.000000", "牧場行動速度倍率", { step: "0.1", min: "0" }),
+    field("FishingDifficultyRate", "advancedSystem", "number", "1.000000", "釣魚難度倍率", { step: "0.1", min: "0" }),
     field("bEnableVoiceChat", "advancedSystem", "boolean", "False", "啟用語音聊天"),
     field("VoiceChatMaxVolumeDistance", "advancedSystem", "number", "3000.000000", "語音最大音量距離", { step: "100", min: "0" }),
     field("VoiceChatZeroVolumeDistance", "advancedSystem", "number", "15000.000000", "語音零音量距離", { step: "100", min: "0" })
@@ -234,10 +237,10 @@
     "BanListURL", "RESTAPIEnabled", "RESTAPIPort", "bShowPlayerList",
     "ChatPostLimitPerMinute", "CrossplayPlatforms", "bIsUseBackupSaveData", "LogFormatType",
     "bIsShowJoinLeftMessage", "SupplyDropSpan", "EnablePredatorBossPal",
-    "MaxBuildingLimitNum", "ServerReplicatePawnCullDistance", "bAllowGlobalPalboxExport",
+    "MaxBuildingLimitNum", "MaxBuildingLimitNumPerPlayer", "ServerReplicatePawnCullDistance", "bAllowGlobalPalboxExport",
     "bAllowGlobalPalboxImport", "EquipmentDurabilityDamageRate",
     "ItemContainerForceMarkDirtyInterval", "PlayerDataPalStorageUpdateCheckTickInterval",
-    "ItemCorruptionMultiplier", "MonsterFarmActionSpeedRate", "DenyTechnologyList",
+    "ItemCorruptionMultiplier", "MonsterFarmActionSpeedRate", "FishingDifficultyRate", "DenyTechnologyList",
     "GuildRejoinCooldownMinutes", "AutoTransferMasterCheckIntervalSeconds",
     "AutoTransferMasterThresholdDays", "MaxGuildsPerFrame", "BlockRespawnTime",
     "RespawnPenaltyDurationThreshold", "RespawnPenaltyTimeScale",
@@ -248,7 +251,7 @@
     "VoiceChatMaxVolumeDistance", "VoiceChatZeroVolumeDistance", "bAllowEnhanceStat_Health",
     "bAllowEnhanceStat_Attack", "bAllowEnhanceStat_Stamina", "bAllowEnhanceStat_Weight",
     "bAllowEnhanceStat_WorkSpeed", "bEnableBuildingPlayerUIdDisplay",
-    "BuildingNameDisplayCacheTTLSeconds"
+    "BuildingNameDisplayCacheTTLSeconds", "bAllowEnemyCampSpawnNearBaseCamp"
   ];
 
   window.settingsSchema = {

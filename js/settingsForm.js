@@ -294,7 +294,7 @@
     if (field.key === "DropItemMaxNum" || field.key === "PhysicsActiveDropItemMaxNum") {
       return 5000;
     }
-    if (field.key === "MaxBuildingLimitNum") {
+    if (field.key === "MaxBuildingLimitNum" || field.key === "MaxBuildingLimitNumPerPlayer") {
       return 10000;
     }
     if (field.key === "BaseCampMaxNum") {

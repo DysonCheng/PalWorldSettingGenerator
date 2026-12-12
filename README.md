@@ -7,7 +7,7 @@ PalWorld Settings Generator 是一個給 PalWorld 專屬伺服器使用的設定
 
 ## 功能總覽
 
-- **Server 1.0 設定支援**：涵蓋目前頁面中的 119 個 PalWorld 伺服器設定項目。
+- **Server 1.0 設定支援**：涵蓋目前頁面中的 122 個 PalWorld 伺服器設定項目。
 - **可視化設定表單**：依照世界規則、Pal 與玩家倍率、物品掉落、建築基地、公會、死亡重生、PvP、公開伺服器、管理 API 與進階系統分類。
 - **產生設定檔**：填完後可直接下載 `PalWorldSettings.ini`。
 - **讀取既有設定**：貼上既有設定文字後可自動解析已知欄位，並列出未知或缺少的設定。
@@ -24,6 +24,13 @@ PalWorld Settings Generator 是一個給 PalWorld 專屬伺服器使用的設定
 ## 新版功能說明
 
 近期版本重新整理了整個介面與操作流程，重點不只是「能產生設定」，而是讓大量伺服器參數更容易掃描、比較與調整。
+
+### Server 1.0 正式版設定補齊（122 項）
+
+- 新增 `MaxBuildingLimitNumPerPlayer`（每位玩家最大建築數量限制），並提供對應的數值滑桿上限設定。
+- 新增 `FishingDifficultyRate`（釣魚難度倍率）。
+- 新增 `bAllowEnemyCampSpawnNearBaseCamp`（允許敵人據點在據點附近生成）。
+- 同步更新 `OptionSettings` 輸出順序與全部 10 種語系翻譯，匯入與匯出皆與官方 Server 1.0 預設設定檔一致。
 
 ### 全新 Apple 風格介面
 
